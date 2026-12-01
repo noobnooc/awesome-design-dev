@@ -64,6 +64,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Icônes](https://icones.js.org) - Icon Explorer with Instant searching.
 - [The Thiings Collection](https://www.thiings.co) - A growing collection of 5000+ free 3D icons, generated with AI. Perfect for designers and creative projects.
 - [Isocons](https://www.isocons.app) - Isometric icons for your products, projects, posters and presentations.
+- [ExodeUI](https://www.exodeui.com/) - Free state-driven, physics-based animated icons and 220+ interactive cursor-tracking mascots for web and mobile apps.
 - [lucide-animated](https://lucide-animated.com) - beautifully crafted animated icons.
 - [macOS Icon Gallery](https://www.macosicongallery.com) - A collection of macOS icons.
 - [Hugeicons](https://hugeicons.com) - 59,000+ icons across multiple styles, with a free core set and a pro library for larger projects.
