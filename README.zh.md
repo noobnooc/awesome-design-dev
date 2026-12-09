@@ -171,6 +171,7 @@
 - [Penpot](https://penpot.app) - Penpot 是基于 Web 的开源设计工具，连接设计师和开发人员之间的差距。
 - [Shots](https://shots.so) - 在几秒钟内创建惊人的模型。
 - [AppScreen](https://appscreen.pro) - 免费的浏览器端 App Store 和 Google Play 截图制作工具，支持设备边框和文案，一次导出所有商店尺寸。
+- [Formatide](https://formatide.com/) - 免费的浏览器图片画布，可将截图拼成长图，或用可调分隔线的模板拼接照片。无需注册或上传文件。
 - [Rive](https://rive.app) - 设计、构建和发布用户界面的新方法
 - [Lottielab](https://www.lottielab.com) - 产品团队的动态设计工具。
 - [iArt](https://www.iart.ai/) - 💵 通过提示词生成动态图形，以对话方式调整，并导出视频，适用于 Logo 动画、动态排版和讲解视频。可免费开始。
