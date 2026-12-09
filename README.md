@@ -181,6 +181,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [tldraw](https://www.tldraw.com) - A collaborative infinite whiteboard for sketching diagrams, wireframes and ideas.
 - [Rotato](https://rotato.app) - 💵 3D mockup images and movies in minutes.
 - [Spline](https://spline.design) - 💵 A place to design and collaborate in 3D.
+- [Mint](https://mint.gg/free-3d-models) - 8,500+ free CC0 downloadable 3D GLB models, an AI 3D model generator, and a remote 3D MCP server for Three.js and coding agents.
 - [Shuffle](https://shuffle.dev/) - 💵 Easily create landing pages, dashboards, and e-commerce templates.
 - [Framer](https://www.framer.com) - 💵 The website builder loved by designers.
 - [Figma](https://www.figma.com) - 💵 A collaborative interface design tool.
