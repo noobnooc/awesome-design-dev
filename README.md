@@ -170,6 +170,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Penpot](https://penpot.app) - Penpot is the web-based open-source design tool that bridges the gap between designers and developers.
 - [Shots](https://shots.so) - Create amazing mockups in seconds.
 - [AppScreen](https://appscreen.pro) - Free App Store and Google Play screenshot maker in the browser, with device frames, captions and every store size exported.
+- [Formatide](https://formatide.com/) - Free browser canvas for stitching screenshots into a long image and arranging photos in adjustable collage grids. No account or upload required.
 - [Rive](https://rive.app) - A new way to design, build, and ship user interfaces
 - [Lottielab](https://www.lottielab.com) - The motion design tool for product teams.
 - [iArt](https://www.iart.ai/) - 💵 Create motion graphics from prompts, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
