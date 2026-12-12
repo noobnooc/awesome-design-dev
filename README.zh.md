@@ -203,7 +203,8 @@
 - [Hero Patterns](https://heropatterns.com) - 可重复平铺的 SVG 背景图案合集，颜色与透明度均可自定义。
 - [Checklist Design](https://www.checklist.design) - 面向网站、应用、组件与流程的最佳实践清单，帮助你在上线前逐项核对细节。
 - [Unicorn Studio](https://www.unicorn.studio) - 在浏览器中设计交互式 WebGL 图形、着色器和滚动特效，并嵌入到任意网站。
-- [Kite](https://kite.new) - 💵 AI 代理和团队共用的设计工具：代理通过 MCP 连接并绘制可编辑图层，画板可复制为 HTML、React 或 Tailwind。提供免费方案。- [FrameSprite](https://www.framesprite.com/) - 💵 AI 2D 序列帧动画与透明精灵图生成器，内置免费的网页端精灵图切割/打包工具和 2D 瓦片地图编辑器。
+- [Kite](https://kite.new) - 💵 AI 代理和团队共用的设计工具：代理通过 MCP 连接并绘制可编辑图层，画板可复制为 HTML、React 或 Tailwind。提供免费方案。
+- [FrameSprite](https://www.framesprite.com/) - 💵 AI 2D 序列帧动画与透明精灵图生成器，内置免费的网页端精灵图切割/打包工具和 2D 瓦片地图编辑器。
 
 
 ## 书籍
