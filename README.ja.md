@@ -203,6 +203,7 @@
 - [Checklist Design](https://www.checklist.design) - Web サイト・アプリ・コンポーネント・フローのベストプラクティス集。公開前に細部まで確認できる。
 - [Unicorn Studio](https://www.unicorn.studio) - インタラクティブな WebGL グラフィックやシェーダー、スクロール演出をブラウザ上で制作し、任意のサイトに埋め込めます。
 - [Kite](https://kite.new) - 💵 AIエージェントとチームが共有するデザインツール。エージェントはMCPで接続して編集可能なレイヤーを描画し、フレームはHTML・React・Tailwindとしてコピーできます。無料プランあり。
+- [FrameSprite](https://www.framesprite.com/) - 💵 AI 2Dスプライトアニメーション＆透過スプライトシート生成ツール。ブラウザ上で使える無料のスプライトシート分割/パッカーおよび2Dタイルマップビルダーを搭載。
 
 ## 書籍
 

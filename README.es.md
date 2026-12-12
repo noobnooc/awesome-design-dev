@@ -203,6 +203,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 - [Checklist Design](https://www.checklist.design) - Colecciones de buenas prácticas para sitios, apps, componentes y flujos, para revisar cada detalle antes de publicar.
 - [Unicorn Studio](https://www.unicorn.studio) - Diseña gráficos WebGL interactivos, shaders y efectos de scroll en el navegador y empótralos en cualquier sitio.
 - [Kite](https://kite.new) - 💵 Una herramienta de diseño que comparten tus agentes de IA y tu equipo: los agentes se conectan por MCP y dibujan capas editables, y los frames se copian como HTML, React o Tailwind. Plan gratuito.
+- [FrameSprite](https://www.framesprite.com/) - 💵 Generador de animaciones de sprites 2D y sprite sheets transparentes con IA, con herramientas gratuitas en el navegador para cortar/empaquetar sprite sheets y crear tilemaps 2D.
 
 ## Libros
 
