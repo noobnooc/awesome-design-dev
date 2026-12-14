@@ -203,6 +203,7 @@
 - [Checklist Design](https://www.checklist.design) - Web サイト・アプリ・コンポーネント・フローのベストプラクティス集。公開前に細部まで確認できる。
 - [Unicorn Studio](https://www.unicorn.studio) - インタラクティブな WebGL グラフィックやシェーダー、スクロール演出をブラウザ上で制作し、任意のサイトに埋め込めます。
 - [Kite](https://kite.new) - 💵 AIエージェントとチームが共有するデザインツール。エージェントはMCPで接続して編集可能なレイヤーを描画し、フレームはHTML・React・Tailwindとしてコピーできます。無料プランあり。
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Rustで書かれたネイティブのデスクトップ向けインターフェースデザインエディタ。.figファイルをローカルのGPUキャンバスで開いて保存でき、内蔵のMCPサーバーでコーディングエージェントが開いているファイルを編集できます。無料、ソース公開（source-available）。
 
 ## 書籍
 

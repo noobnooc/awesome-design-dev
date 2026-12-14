@@ -204,6 +204,7 @@
 - [Checklist Design](https://www.checklist.design) - 面向网站、应用、组件与流程的最佳实践清单，帮助你在上线前逐项核对细节。
 - [Unicorn Studio](https://www.unicorn.studio) - 在浏览器中设计交互式 WebGL 图形、着色器和滚动特效，并嵌入到任意网站。
 - [Kite](https://kite.new) - 💵 AI 代理和团队共用的设计工具：代理通过 MCP 连接并绘制可编辑图层，画板可复制为 HTML、React 或 Tailwind。提供免费方案。
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - 用 Rust 编写的原生桌面界面设计编辑器，可在本地 GPU 画布上打开并保存 .fig 文件，内置 MCP 服务器，让编码代理直接编辑当前打开的文件。免费，源码可见（source-available）。
 
 ## 书籍
 
