@@ -203,6 +203,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 - [Checklist Design](https://www.checklist.design) - Des recueils de bonnes pratiques pour sites, applications, composants et parcours, afin de vérifier chaque détail avant la mise en ligne.
 - [Unicorn Studio](https://www.unicorn.studio) - Concevez des graphismes WebGL interactifs, des shaders et des effets de défilement dans le navigateur, puis intégrez-les à n'importe quel site.
 - [Kite](https://kite.new) - 💵 Un outil de design partagé par vos agents IA et votre équipe : les agents se connectent via MCP et dessinent des calques modifiables, et les frames se copient en HTML, React ou Tailwind. Offre gratuite.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Un éditeur natif de design d'interface pour ordinateur, écrit en Rust, qui ouvre et enregistre les fichiers .fig en local sur un canevas GPU, avec un serveur MCP intégré pour que les agents de code modifient le fichier ouvert. Gratuit, code source disponible (source-available).
 
 ## Livres
 
