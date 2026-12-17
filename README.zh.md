@@ -204,6 +204,7 @@
 - [Checklist Design](https://www.checklist.design) - 面向网站、应用、组件与流程的最佳实践清单，帮助你在上线前逐项核对细节。
 - [Unicorn Studio](https://www.unicorn.studio) - 在浏览器中设计交互式 WebGL 图形、着色器和滚动特效，并嵌入到任意网站。
 - [Kite](https://kite.new) - 💵 AI 代理和团队共用的设计工具：代理通过 MCP 连接并绘制可编辑图层，画板可复制为 HTML、React 或 Tailwind。提供免费方案。
+- [Magic Hour](https://magichour.ai/) - 💵 面向创作者和团队的浏览器端 AI 视频、图像和音频创作与编辑平台，支持图生视频、口型同步，并为开发者提供 API 和 SDK。提供免费方案。
 
 ## 书籍
 
