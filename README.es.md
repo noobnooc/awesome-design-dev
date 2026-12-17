@@ -203,6 +203,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 - [Checklist Design](https://www.checklist.design) - Colecciones de buenas prácticas para sitios, apps, componentes y flujos, para revisar cada detalle antes de publicar.
 - [Unicorn Studio](https://www.unicorn.studio) - Diseña gráficos WebGL interactivos, shaders y efectos de scroll en el navegador y empótralos en cualquier sitio.
 - [Kite](https://kite.new) - 💵 Una herramienta de diseño que comparten tus agentes de IA y tu equipo: los agentes se conectan por MCP y dibujan capas editables, y los frames se copian como HTML, React o Tailwind. Plan gratuito.
+- [Magic Hour](https://magichour.ai/) - 💵 Plataforma en el navegador de creación y edición de video, imagen y audio con IA para creadores y equipos, con imagen a video, sincronización labial y API/SDKs para desarrolladores. Plan gratuito.
 
 ## Libros
 
