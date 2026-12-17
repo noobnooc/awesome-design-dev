@@ -174,6 +174,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 - [Lottielab](https://www.lottielab.com) - La herramienta de diseño de movimiento para equipos de producto.
 - [iArt](https://www.iart.ai/) - 💵 Crea motion graphics a partir de prompts, refínalos conversando y exporta vídeos para animaciones de logotipos, tipografía cinética y vídeos explicativos. Gratis para empezar.
 - [EasyLottie](https://www.easylottie.com) - Herramientas gratuitas en el navegador para previsualizar, cambiar colores, comprimir y convertir animaciones Lottie, sin subir archivos ni registrarse.
+- [SpokesX Video Safe-Zone & Caption Tools](https://www.spokesx.com/tools) - Herramientas gratuitas en el navegador para previsualizar zonas seguras 9:16 (TikTok, Reels, Shorts), planificar storyboards y exportar subtítulos WebVTT (.vtt) y SRT verificados sin subir archivos ni registrarse.
 - [Notion Avatar Maker](https://notion-avatar.app) - Creando avatares estilo Notion.
 - [Haikei](https://haikei.app) - Genera fondos SVG únicos, blobs, ondas y otros recursos de diseño directamente en el navegador.
 - [Pic2Vector](https://pic2vector.com/) - Convertidor gratuito en el navegador de PNG/JPG/WebP a SVG por capas. El trazado se hace en local con WebAssembly (vtracer), sin subir imágenes ni crear cuenta.
