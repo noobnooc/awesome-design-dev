@@ -174,6 +174,7 @@
 - [Lottielab](https://www.lottielab.com) - プロダクトチーム用のモーションデザインツール。
 - [iArt](https://www.iart.ai/) - 💵 プロンプトからモーショングラフィックスを生成し、対話で調整して動画として書き出せます。ロゴアニメーション、キネティックタイポグラフィ、解説動画向け。無料で始められます。
 - [EasyLottie](https://www.easylottie.com) - Lottie アニメーションのプレビュー、色変更、圧縮、変換ができる無料のブラウザツール。アップロードや登録は不要。
+- [SpokesX Video Safe-Zone & Caption Tools](https://www.spokesx.com/tools) - 9:16 ショート動画（TikTok・Reels・Shorts）の UI セーフゾーン確認、絵コンテ設計、CPL/CPS 検証済み WebVTT (.vtt)・SRT 字幕書き出しを登録・アップロード不要で行える無料ブラウザツール集。
 - [Notion Avatar Maker](https://notion-avatar.app) - Notion 風アバターの作成。
 - [Haikei](https://haikei.app) - ブラウザ上でユニークな SVG の背景、ブロブ、波などのデザインアセットを生成。
 - [Pic2Vector](https://pic2vector.com/) - PNG/JPG/WebP をレイヤー付き SVG に変換する無料のブラウザツール。WebAssembly（vtracer）でローカル処理し、画像のアップロードやアカウントは不要。

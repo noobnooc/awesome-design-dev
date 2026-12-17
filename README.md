@@ -174,6 +174,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Lottielab](https://www.lottielab.com) - The motion design tool for product teams.
 - [iArt](https://www.iart.ai/) - 💵 Create motion graphics from prompts, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [EasyLottie](https://www.easylottie.com) - Free browser tools to preview, recolor, compress and convert Lottie animations, with no upload or sign-up.
+- [SpokesX Video Safe-Zone & Caption Tools](https://www.spokesx.com/tools) - Free browser tools to preview 9:16 TikTok, Reels and Shorts UI safe zones, plan 4-beat video storyboards, and export CPL/CPS-checked WebVTT (.vtt) and SRT subtitles with no upload or sign-up.
 - [Notion Avatar Maker](https://notion-avatar.app) - Making notion-style avatars.
 - [Haikei](https://haikei.app) - Generate unique SVG backgrounds, blobs, waves and other design assets right in the browser.
 - [Pic2Vector](https://pic2vector.com/) - Free in-browser PNG/JPG/WebP to layered SVG converter. Tracing runs locally with WebAssembly (vtracer); images never uploaded; no account.
