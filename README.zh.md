@@ -20,6 +20,7 @@
 ## UI 组件库
 
 - [Shadcn](https://ui.shadcn.com) - 一套精美设计的可访问组件和代码分发平台。适用于您喜欢的框架。
+- [Gelatin UI](https://gelatinui.com/) - 可在线预览并通过 shadcn 安装的 React 组件和页面区块，提供免费和付费内容。
 - [Radix UI](https://www.radix-ui.com/) - 一个开源组件库，针对快速开发、易于维护和可访问性进行了优化。
 - [Magic UI](https://magicui.design) - 150+ 免费开源的动画组件和效果，使用 React、Typescript、Tailwind CSS 和 Motion 构建。
 - [Aceternity UI](https://ui.aceternity.com) - 复制粘贴最流行的组件，无需担心样式和动画即可在您的网站中使用。

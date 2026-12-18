@@ -20,6 +20,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 ## Bibliothèques UI
 
 - [Shadcn](https://ui.shadcn.com) - Un ensemble de composants magnifiquement conçus et accessibles et une plateforme de distribution de code. Fonctionne avec vos frameworks préférés.
+- [Gelatin UI](https://gelatinui.com/) - Composants et blocs React avec aperçu interactif et installation via shadcn. Le catalogue propose des éléments gratuits et payants.
 - [Radix UI](https://www.radix-ui.com/) - Une bibliothèque de composants open source optimisée pour un développement rapide, une maintenance facile et l'accessibilité.
 - [Magic UI](https://magicui.design) - Plus de 150 composants et effets animés gratuits et open source construits avec React, Typescript, Tailwind CSS et Motion.
 - [Aceternity UI](https://ui.aceternity.com) - Copiez-collez les composants les plus tendance et utilisez-les dans vos sites web sans vous soucier du style et des animations.
