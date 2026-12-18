@@ -20,6 +20,7 @@
 ## UI ライブラリ
 
 - [Shadcn](https://ui.shadcn.com) - 美しくデザインされ、アクセシブルなコンポーネントセットとコード配布プラットフォーム。お気に入りのフレームワークで動作します。
+- [Gelatin UI](https://gelatinui.com/) - プレビューで動作を確認し、shadcn でインストールできる React コンポーネントとブロック。無料版と有料版があります。
 - [Radix UI](https://www.radix-ui.com/) - 高速開発、簡単なメンテナンス、アクセシビリティに最適化されたオープンソースコンポーネントライブラリ。
 - [Magic UI](https://magicui.design) - React、TypeScript、Tailwind CSS、Motion で構築された 150 以上の無料でオープンソースのアニメーションコンポーネントとエフェクト。
 - [Aceternity UI](https://ui.aceternity.com) - 最も人気のあるコンポーネントをコピー＆ペーストして、スタイリングやアニメーションを気にすることなくウェブサイトで使用できます。

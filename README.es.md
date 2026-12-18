@@ -20,6 +20,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 ## Librerías UI
 
 - [Shadcn](https://ui.shadcn.com) - Un conjunto de componentes hermosamente diseñados y accesibles, y una plataforma de distribución de código. Funciona con tus frameworks favoritos.
+- [Gelatin UI](https://gelatinui.com/) - Componentes y bloques de React con vista previa e instalación mediante shadcn. Incluye opciones gratuitas y de pago.
 - [Radix UI](https://www.radix-ui.com/) - Una librería de componentes de código abierto optimizada para desarrollo rápido, mantenimiento fácil y accesibilidad.
 - [Magic UI](https://magicui.design) - Más de 150 componentes y efectos animados gratuitos y de código abierto construidos con React, Typescript, Tailwind CSS y Motion.
 - [Aceternity UI](https://ui.aceternity.com) - Copia y pega los componentes más populares y úsalos en tus sitios web sin preocuparte por el estilo y las animaciones.
