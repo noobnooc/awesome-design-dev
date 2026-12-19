@@ -164,6 +164,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 - [Khroma](https://www.khroma.co) - Entrena un modelo con los colores que te gustan y genera paletas infinitas que puedes buscar y guardar.
 - [Leonardo](https://leonardocolor.io) - La herramienta de código abierto de Adobe para generar sistemas de color accesibles a partir de ratios de contraste objetivo.
 - [Mesh Gradient](https://www.meshgradient.com) - Crea bellos y únicos degradados de malla basados en shaders con unos pocos clics.
+- [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) - Valores hex y RGB lineal de la luz de cuerpo negro de 1000K a 15000K, calculados con la ley de Planck, para paletas de luz cálida y fría.
 
 ## Herramientas
 
