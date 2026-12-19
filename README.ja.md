@@ -164,6 +164,7 @@
 - [Khroma](https://www.khroma.co) - 好みの色を学習させ、検索・保存できるパレットを無限に生成してくれるツール。
 - [Leonardo](https://leonardocolor.io) - 目標とするコントラスト比からアクセシブルなカラーシステムを生成する、Adobe 製のオープンソースツール。
 - [Mesh Gradient](https://www.meshgradient.com) - シェーダーを使った美しくユニークなメッシュグラデーションを、数クリックで作成できます。
+- [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) - 1000K から 15000K までの黒体放射の色を、プランクの法則から計算した Hex 値とリニア RGB 値で一覧できるチャート。暖色や寒色の照明パレットに。
 
 ## ツール
 
