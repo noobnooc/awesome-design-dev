@@ -51,6 +51,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 - [Kibo UI](https://www.kibo-ui.com) - Des composants composables et accessibles pour shadcn/ui, y compris des éléments complexes comme des éditeurs, des tableaux kanban et des téléversements de fichiers.
 - [mapcn](https://www.mapcn.dev) - Composants de cartes gratuits et open source pour React, basés sur MapLibre, stylés avec Tailwind et installés via la CLI shadcn.
 - [Animate UI](https://animate-ui.com) - Composants React animés open source basés sur Radix UI, Base UI et React Aria, avec une CLI pour ajouter du mouvement aux composants shadcn/ui existants.
+- [Overprint](https://github.com/vincentkoc/overprint) - Composants HTML, CSS et SolidJS pour les tableaux de données, les frises chronologiques et les vues comparatives.
 
 ## Icônes
 

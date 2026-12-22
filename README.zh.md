@@ -51,6 +51,7 @@
 - [Kibo UI](https://www.kibo-ui.com) - 为 shadcn/ui 打造的可组合、可访问组件，包含编辑器、看板、文件上传等复杂组件。
 - [mapcn](https://www.mapcn.dev) - 免费开源的 React 地图组件，基于 MapLibre，使用 Tailwind 样式，并通过 shadcn CLI 安装。
 - [Animate UI](https://animate-ui.com) - 基于 Radix UI、Base UI 和 React Aria 构建的开源动画 React 组件，并提供 CLI 为现有 shadcn/ui 组件添加动效。
+- [Overprint](https://github.com/vincentkoc/overprint) - 用 HTML、CSS 和 SolidJS 构建数据表格、时间线和对比视图的组件库。
 
 ## 图标
 
