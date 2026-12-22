@@ -51,6 +51,7 @@
 - [Kibo UI](https://www.kibo-ui.com) - shadcn/ui 向けの組み合わせ可能でアクセシブルなコンポーネント。エディターやカンバンボード、ファイルアップロードなど複雑な要素も揃っています。
 - [mapcn](https://www.mapcn.dev) - MapLibre ベースで Tailwind によるスタイリング、shadcn CLI でインストールできる無料オープンソースの React 地図コンポーネント。
 - [Animate UI](https://animate-ui.com) - Radix UI、Base UI、React Aria をベースにしたオープンソースのアニメーション React コンポーネント。既存の shadcn/ui コンポーネントに動きを加える CLI も提供。
+- [Overprint](https://github.com/vincentkoc/overprint) - データテーブル、タイムライン、比較画面を構築するための HTML、CSS、SolidJS コンポーネント集。
 
 ## アイコン
 

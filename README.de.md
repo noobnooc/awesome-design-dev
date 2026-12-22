@@ -51,6 +51,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Kibo UI](https://www.kibo-ui.com) - Kombinierbare, barrierefreie Komponenten für shadcn/ui, inklusive komplexer Bausteine wie Editoren, Kanban-Boards und Datei-Uploads.
 - [mapcn](https://www.mapcn.dev) - Kostenlose, quelloffene Karten-Komponenten für React auf Basis von MapLibre, mit Tailwind gestaltet und per shadcn-CLI installierbar.
 - [Animate UI](https://animate-ui.com) - Quelloffene animierte React-Komponenten auf Basis von Radix UI, Base UI und React Aria, mit CLI, um bestehenden shadcn/ui-Komponenten Bewegung hinzuzufügen.
+- [Overprint](https://github.com/vincentkoc/overprint) - HTML-, CSS- und SolidJS-Komponenten für Datentabellen, Zeitleisten und Vergleichsansichten.
 
 ## Icons
 
