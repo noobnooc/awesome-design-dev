@@ -200,6 +200,7 @@
 - [Wakamai Fondue](https://wakamaifondue.com) - フォントをドロップするだけで、その機能をすべて確認できます。グリフ、OpenType 機能、可変軸、対応言語まで。
 - [Open Props](https://open-props.style) - 強化された CSS 変数。色・グラデーション・シャドウ・イージングなどを丁寧に設計したデザイントークン集。
 - [Hero Patterns](https://heropatterns.com) - 色と不透明度をカスタマイズできる、繰り返し使える SVG 背景パターン集。
+- [WebGPU Storm Clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) - WebGPU で雷雲と稲妻をキャンバスに描画。ブラウザで WGSL シェーダーのコードを確認してコピーできます。
 - [Checklist Design](https://www.checklist.design) - Web サイト・アプリ・コンポーネント・フローのベストプラクティス集。公開前に細部まで確認できる。
 - [Unicorn Studio](https://www.unicorn.studio) - インタラクティブな WebGL グラフィックやシェーダー、スクロール演出をブラウザ上で制作し、任意のサイトに埋め込めます。
 - [Kite](https://kite.new) - 💵 AIエージェントとチームが共有するデザインツール。エージェントはMCPで接続して編集可能なレイヤーを描画し、フレームはHTML・React・Tailwindとしてコピーできます。無料プランあり。

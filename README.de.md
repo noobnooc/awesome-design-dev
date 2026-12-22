@@ -200,6 +200,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Wakamai Fondue](https://wakamaifondue.com) - Schrift hineinziehen und sehen, was sie kann – Glyphen, OpenType-Funktionen, variable Achsen und Sprachunterstützung.
 - [Open Props](https://open-props.style) - Aufgewertete CSS-Variablen: sorgfältig gestaltete Design-Tokens für Farben, Verläufe, Schatten, Easings und mehr.
 - [Hero Patterns](https://heropatterns.com) - Eine Sammlung wiederholbarer SVG-Hintergrundmuster, in Farbe und Deckkraft anpassbar.
+- [WebGPU Storm Clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) - Gewitterwolken und Blitze mit WebGPU auf einem Canvas rendern und den WGSL-Shadercode im Browser ansehen und kopieren.
 - [Checklist Design](https://www.checklist.design) - Sammlungen von Best Practices für Websites, Apps, Komponenten und Flows – damit vor dem Launch jedes Detail stimmt.
 - [Unicorn Studio](https://www.unicorn.studio) - Interaktive WebGL-Grafiken, Shader und Scroll-Effekte im Browser gestalten und in jede Website einbetten.
 - [Kite](https://kite.new) - 💵 Ein Design-Tool, das sich deine KI-Agenten und dein Team teilen: Agenten verbinden sich per MCP und zeichnen bearbeitbare Ebenen, Frames lassen sich als HTML, React oder Tailwind kopieren. Kostenloser Plan.
