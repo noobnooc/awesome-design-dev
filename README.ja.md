@@ -51,6 +51,7 @@
 - [Kibo UI](https://www.kibo-ui.com) - shadcn/ui 向けの組み合わせ可能でアクセシブルなコンポーネント。エディターやカンバンボード、ファイルアップロードなど複雑な要素も揃っています。
 - [mapcn](https://www.mapcn.dev) - MapLibre ベースで Tailwind によるスタイリング、shadcn CLI でインストールできる無料オープンソースの React 地図コンポーネント。
 - [Animate UI](https://animate-ui.com) - Radix UI、Base UI、React Aria をベースにしたオープンソースのアニメーション React コンポーネント。既存の shadcn/ui コンポーネントに動きを加える CLI も提供。
+- [Liquid Metal Kit](https://quantumkuba.github.io/liquid-metal-kit/) - 液体金属でできた 27 個のアニメーションコンポーネントを収録したオープンソースの React ライブラリ。金属の質感と色を変更でき、画面遷移とロゴエフェクトも提供。
 
 ## アイコン
 

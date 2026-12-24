@@ -51,6 +51,7 @@
 - [Kibo UI](https://www.kibo-ui.com) - 为 shadcn/ui 打造的可组合、可访问组件，包含编辑器、看板、文件上传等复杂组件。
 - [mapcn](https://www.mapcn.dev) - 免费开源的 React 地图组件，基于 MapLibre，使用 Tailwind 样式，并通过 shadcn CLI 安装。
 - [Animate UI](https://animate-ui.com) - 基于 Radix UI、Base UI 和 React Aria 构建的开源动画 React 组件，并提供 CLI 为现有 shadcn/ui 组件添加动效。
+- [Liquid Metal Kit](https://quantumkuba.github.io/liquid-metal-kit/) - 开源 React 组件库，包含 27 个液态金属质感的动画组件，支持自定义金属与颜色，并提供视图过渡和 Logo 效果。
 
 ## 图标
 
