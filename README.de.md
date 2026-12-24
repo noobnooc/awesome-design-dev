@@ -78,6 +78,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Iconify](https://iconify.design) - Ein einheitliches Framework für über 300.000 quelloffene Vektor-Icons aus mehr als 200 Icon-Sets, nutzbar in jedem Framework.
 - [Lordicon](https://lordicon.com) - Animierte Icon-Bibliothek mit über 9700 kostenlosen Icons und einem größeren Premium-Angebot, für Web, React und Figma.
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 kostenlose, handgezeichnete SVG-Icons, die sich selbst zeichnen und wackeln. MIT.
+- [jhuicon](https://icon.jhu.kr) - 10.000 kostenlose SVG-Icons unter MIT-Lizenz (20.000 Dateien in Linien- und gefüllter Version), mit koreanischer und englischer Suche, öffentlicher API und MCP-Server.
 
 ## Illustrationen
 

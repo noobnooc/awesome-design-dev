@@ -78,6 +78,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 - [Iconify](https://iconify.design) - Un framework unifié réunissant plus de 300 000 icônes vectorielles open source issues de plus de 200 collections, utilisables partout.
 - [Lordicon](https://lordicon.com) - Bibliothèque d'icônes animées avec plus de 9700 icônes gratuites et un catalogue premium plus large, pour le web, React et Figma.
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 icônes SVG gratuites dessinées à la main, qui se tracent toutes seules et frétillent. MIT.
+- [jhuicon](https://icon.jhu.kr) - 10 000 icônes SVG gratuites sous licence MIT (20 000 fichiers en version trait et pleine), avec recherche en coréen et en anglais, API publique et serveur MCP.
 
 ## Illustrations
 

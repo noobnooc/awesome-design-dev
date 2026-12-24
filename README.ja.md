@@ -78,6 +78,7 @@
 - [Iconify](https://iconify.design) - 200 以上のアイコンセットから 30 万以上のオープンソースベクターアイコンを統一的に扱えるフレームワーク。どのフレームワークでも利用できます。
 - [Lordicon](https://lordicon.com) - 9,700以上の無料アイコンとさらに豊富なプレミアムセットを備えたアニメーションアイコンライブラリ。Web、React、Figma に対応。
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 自分で描かれ、ゆらゆら動き続ける無料の手描き SVG アイコン 197 個。MIT。
+- [jhuicon](https://icon.jhu.kr) - MIT ライセンスの無料 SVG アイコン 10,000 個（線形と塗りつぶしで計 20,000 ファイル）。韓国語・英語の検索、公開 API、MCP サーバーに対応。
 
 ## イラスト
 

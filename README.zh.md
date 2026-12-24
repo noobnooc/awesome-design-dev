@@ -79,6 +79,7 @@
 - [Iconify](https://iconify.design) - 统一的图标框架，汇集 200 多个图标集、30 万+ 开源矢量图标，可在任意前端框架中使用。
 - [Lordicon](https://lordicon.com) - 动画图标库，提供 9700+ 免费图标和更庞大的付费图标集，支持 Web、React 和 Figma。
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 个免费手绘 SVG 图标，会自己画出来并持续轻轻抖动。MIT 协议。
+- [jhuicon](https://icon.jhu.kr) - 10,000 个采用 MIT 许可的免费 SVG 图标（线形与填充共 20,000 个文件），支持韩语和英语搜索，并提供公开 API 和 MCP 服务器。
 
 ## 插图
 
