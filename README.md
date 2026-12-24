@@ -173,6 +173,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Rive](https://rive.app) - A new way to design, build, and ship user interfaces
 - [Lottielab](https://www.lottielab.com) - The motion design tool for product teams.
 - [iArt](https://www.iart.ai/) - 💵 Create motion graphics from prompts, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
+- [Marly Studio](https://marly.studio/) - 💵 Turn recorded product walkthroughs into captioned vertical demo clips in the browser. Free for 1 hour per week without login or 3 hours per week with Google sign-in.
 - [EasyLottie](https://www.easylottie.com) - Free browser tools to preview, recolor, compress and convert Lottie animations, with no upload or sign-up.
 - [Notion Avatar Maker](https://notion-avatar.app) - Making notion-style avatars.
 - [Haikei](https://haikei.app) - Generate unique SVG backgrounds, blobs, waves and other design assets right in the browser.

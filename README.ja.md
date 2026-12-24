@@ -173,6 +173,7 @@
 - [Rive](https://rive.app) - ユーザーインターフェースをデザイン、構築、配信する新しい方法。
 - [Lottielab](https://www.lottielab.com) - プロダクトチーム用のモーションデザインツール。
 - [iArt](https://www.iart.ai/) - 💵 プロンプトからモーショングラフィックスを生成し、対話で調整して動画として書き出せます。ロゴアニメーション、キネティックタイポグラフィ、解説動画向け。無料で始められます。
+- [Marly Studio](https://marly.studio/) - 💵 録画した製品デモをブラウザで字幕付きの縦型ショート動画に編集。ログインなしで週1時間、Googleログインで週3時間まで無料。
 - [EasyLottie](https://www.easylottie.com) - Lottie アニメーションのプレビュー、色変更、圧縮、変換ができる無料のブラウザツール。アップロードや登録は不要。
 - [Notion Avatar Maker](https://notion-avatar.app) - Notion 風アバターの作成。
 - [Haikei](https://haikei.app) - ブラウザ上でユニークな SVG の背景、ブロブ、波などのデザインアセットを生成。

@@ -173,6 +173,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 - [Rive](https://rive.app) - Une nouvelle façon de concevoir, construire et expédier des interfaces utilisateur.
 - [Lottielab](https://www.lottielab.com) - L'outil de design de mouvement pour équipes produit.
 - [iArt](https://www.iart.ai/) - 💵 Créez des motion graphics à partir de prompts, affinez-les en conversant et exportez des vidéos pour des animations de logo, de la typographie cinétique et des vidéos explicatives. Gratuit pour commencer.
+- [Marly Studio](https://marly.studio/) - 💵 Créez dans le navigateur des extraits verticaux sous-titrés à partir de démos produit enregistrées. Gratuit pour 1 h par semaine sans connexion ou 3 h avec Google.
 - [EasyLottie](https://www.easylottie.com) - Outils gratuits dans le navigateur pour prévisualiser, recolorer, compresser et convertir des animations Lottie, sans envoi de fichiers ni inscription.
 - [Notion Avatar Maker](https://notion-avatar.app) - Création d'avatars style Notion.
 - [Haikei](https://haikei.app) - Générez des arrière-plans SVG uniques, blobs, vagues et autres ressources de design directement dans le navigateur.

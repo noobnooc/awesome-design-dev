@@ -174,6 +174,7 @@
 - [Rive](https://rive.app) - 设计、构建和发布用户界面的新方法
 - [Lottielab](https://www.lottielab.com) - 产品团队的动态设计工具。
 - [iArt](https://www.iart.ai/) - 💵 通过提示词生成动态图形，以对话方式调整，并导出视频，适用于 Logo 动画、动态排版和讲解视频。可免费开始。
+- [Marly Studio](https://marly.studio/) - 💵 在浏览器中将录制的产品演示剪辑为带字幕的竖屏短片。无需登录每周可免费处理 1 小时，使用 Google 登录后每周可免费处理 3 小时。
 - [EasyLottie](https://www.easylottie.com) - 免费的浏览器端 Lottie 工具：预览、改色、压缩和格式转换，无需上传和注册。
 - [Notion Avatar Maker](https://notion-avatar.app) - 制作 notion 风格头像。
 - [Haikei](https://haikei.app) - 直接在浏览器中生成独特的 SVG 背景、色块、波浪等设计素材。
