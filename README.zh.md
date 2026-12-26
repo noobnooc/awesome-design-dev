@@ -144,6 +144,7 @@
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - 第一家开源字体铸造厂，提供精心制作、可自由用于任何项目的字体。
 - [Geist](https://vercel.com/font) - Vercel 出品的开源无衬线、等宽和像素字体，专为面向开发者的界面设计。
 - [Velvetyne](https://velvetyne.fr) - 自由字体铸造厂，发布数百款免费、实验性的开源字体。
+- [FontTry](https://fonttry.com/) - 免费的在线商用字体预览与透明 PNG 标题图导出工具，无需注册，字体库持续扩充。
 
 ## 颜色
 
