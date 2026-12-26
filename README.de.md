@@ -143,6 +143,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - Die erste quelloffene Schriftgießerei mit sorgfältig gestalteten Schriften, frei für jedes Projekt.
 - [Geist](https://vercel.com/font) - Vercels quelloffene Sans-, Mono- und Pixel-Schriften, gestaltet für Entwickleroberflächen.
 - [Velvetyne](https://velvetyne.fr) - Eine freie Schriftgießerei, die Hunderte kostenlose, experimentelle und quelloffene Schriften veröffentlicht.
+- [FontTry](https://fonttry.com/) - Ein kostenloses Online-Tool, um Schriften für die kommerzielle Nutzung in der Vorschau anzusehen und Titelgrafiken als transparente PNG zu exportieren, ohne Anmeldung und mit einer laufend wachsenden Schriftbibliothek.
 
 ## Farben
 

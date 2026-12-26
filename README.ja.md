@@ -143,6 +143,7 @@
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - 世界初のオープンソース活字工房。丁寧に作られた書体をどんなプロジェクトでも自由に使える。
 - [Geist](https://vercel.com/font) - Vercel によるオープンソースのサンセリフ・等幅・ピクセル書体。開発者向け UI のために設計されている。
 - [Velvetyne](https://velvetyne.fr) - 無料で実験的なオープンソース書体を数百点公開している、リブレ（自由）なタイプファウンドリ。
+- [FontTry](https://fonttry.com/) - 商用利用できるフォントをオンラインで試し、透明背景の PNG タイトル画像として書き出せる無料ツール。登録不要で、フォントライブラリは継続的に拡充されています。
 
 ## 色
 

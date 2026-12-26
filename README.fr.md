@@ -143,6 +143,7 @@ Aussi disponible en : [English](README.md) | [中文](README.zh.md) | [Español]
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - La première fonderie typographique open source, avec des fontes soignées, libres pour tout projet.
 - [Geist](https://vercel.com/font) - Les fontes open source sans, mono et pixel de Vercel, conçues pour les interfaces destinées aux développeurs.
 - [Velvetyne](https://velvetyne.fr) - Une fonderie typographique libre qui publie des centaines de caractères gratuits, expérimentaux et open source.
+- [FontTry](https://fonttry.com/) - Un outil en ligne gratuit pour prévisualiser des polices utilisables commercialement et exporter des titres en PNG transparent, sans inscription, avec une bibliothèque de polices qui s'enrichit en continu.
 
 ## Couleurs
 

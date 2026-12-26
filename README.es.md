@@ -143,6 +143,7 @@ También disponible en: [English](README.md) | [中文](README.zh.md) | [França
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - La primera fundición tipográfica de código abierto, con tipografías bien construidas y libres para cualquier proyecto.
 - [Geist](https://vercel.com/font) - Las tipografías sans, mono y pixel de código abierto de Vercel, diseñadas para interfaces orientadas a desarrolladores.
 - [Velvetyne](https://velvetyne.fr) - Una fundición tipográfica libre que publica cientos de tipografías gratuitas, experimentales y de código abierto.
+- [FontTry](https://fonttry.com/) - Una herramienta online gratuita para previsualizar tipografías de uso comercial y exportar gráficos de título en PNG transparente, sin registro y con una biblioteca de fuentes en continua ampliación.
 
 ## Colores
 

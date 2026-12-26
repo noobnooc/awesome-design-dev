@@ -143,6 +143,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com) - The first open-source type foundry, with well-crafted typefaces free to use in any project.
 - [Geist](https://vercel.com/font) - Vercel's open-source sans, mono and pixel typefaces, designed for developer-facing interfaces.
 - [Velvetyne](https://velvetyne.fr) - A libre type foundry publishing hundreds of free, experimental and open-source typefaces.
+- [FontTry](https://fonttry.com/) - A free online tool to preview commercial-use fonts and export transparent PNG title graphics, with no sign-up required and a continuously expanding font library.
 
 ## Colors
 
