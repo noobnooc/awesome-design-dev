@@ -165,6 +165,7 @@
 - [Khroma](https://www.khroma.co) - 根据你喜欢的颜色训练模型，持续生成可搜索和收藏的配色方案。
 - [Leonardo](https://leonardocolor.io) - Adobe 开源的配色工具，可根据目标对比度生成可访问的配色系统。
 - [Mesh Gradient](https://www.meshgradient.com) - 使用着色器几步即可生成漂亮独特的网格渐变。
+- [Z-AX Hex Color Picker](https://z-ax.com/hexcolor/) - 免费的浏览器取色器：选择颜色或从屏幕取色（EyeDropper），复制 HEX、RGB、HSL 代码，并查看相配的颜色和色阶。
 
 ## 工具
 

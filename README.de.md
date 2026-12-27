@@ -164,6 +164,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Khroma](https://www.khroma.co) - Trainiert ein Modell auf deine Lieblingsfarben und erzeugt daraus endlose Paletten zum Suchen und Speichern.
 - [Leonardo](https://leonardocolor.io) - Adobes quelloffenes Werkzeug, das barrierefreie Farbsysteme anhand gewünschter Kontrastverhältnisse erzeugt.
 - [Mesh Gradient](https://www.meshgradient.com) - Erstelle mit wenigen Klicks schöne, einzigartige Shader-basierte Mesh-Verläufe.
+- [Z-AX Hex Color Picker](https://z-ax.com/hexcolor/) - Kostenloser Farbwähler im Browser: Farbe wählen oder direkt vom Bildschirm aufnehmen (EyeDropper), HEX-, RGB- und HSL-Codes kopieren und passende Farben und Abstufungen sehen.
 
 ## Werkzeuge
 

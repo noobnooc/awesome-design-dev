@@ -164,6 +164,7 @@
 - [Khroma](https://www.khroma.co) - 好みの色を学習させ、検索・保存できるパレットを無限に生成してくれるツール。
 - [Leonardo](https://leonardocolor.io) - 目標とするコントラスト比からアクセシブルなカラーシステムを生成する、Adobe 製のオープンソースツール。
 - [Mesh Gradient](https://www.meshgradient.com) - シェーダーを使った美しくユニークなメッシュグラデーションを、数クリックで作成できます。
+- [Z-AX Hex Color Picker](https://z-ax.com/hexcolor/) - ブラウザで使える無料のカラーピッカー。色を選ぶか画面から取得（EyeDropper）し、HEX・RGB・HSL コードをコピーして、合う色や色合いを確認できます。
 
 ## ツール
 

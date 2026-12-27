@@ -164,6 +164,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Khroma](https://www.khroma.co) - Trains a model on the colors you like, then generates endless palettes you can search and save.
 - [Leonardo](https://leonardocolor.io) - Adobe's open-source tool for generating accessible color systems from target contrast ratios.
 - [Mesh Gradient](https://www.meshgradient.com) - Create beautiful, unique shader-based mesh gradients in a few clicks.
+- [Z-AX Hex Color Picker](https://z-ax.com/hexcolor/) - Free browser color picker: pick a color or grab one from the screen (EyeDropper), then copy its HEX, RGB and HSL codes and see matching colors and shades.
 
 ## Tools
 
