@@ -80,7 +80,6 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 free hand-drawn SVG icons that draw themselves and wiggle. MIT.
 - [8vec](https://8vec.com) - Free vector brand logos and country flags in SVG, print-ready PDF, EPS, and transparent PNG with brand HEX/CMYK color extraction.
 
-
 ## Illustrations
 
 - [Artvee](https://artvee.com) - Browse and download high-resolution, public domain paintings, posters and illustrations.
