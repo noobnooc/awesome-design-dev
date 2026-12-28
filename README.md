@@ -204,6 +204,8 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Unicorn Studio](https://www.unicorn.studio) - Design interactive WebGL graphics, shaders and scroll effects in the browser and embed them in any site.
 - [Kite](https://kite.new) - 💵 A design tool your AI agents and your team share: agents connect over MCP and draw editable layers, and frames copy out as HTML, React or Tailwind. Free plan.
 
+- [Seeli Online PSD Viewer](https://seeli.ai/tools/psd-viewer) - Free browser-local Photoshop PSD layer inspector and PNG layer exporter; files stay on your device with no upload or sign-up.
+
 ## Books
 
 - [The Book of Shaders](https://thebookofshaders.com) - This is a gentle step-by-step guide through the abstract and complex universe of Fragment Shaders.
