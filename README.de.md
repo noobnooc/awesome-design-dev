@@ -78,6 +78,7 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Iconify](https://iconify.design) - Ein einheitliches Framework für über 300.000 quelloffene Vektor-Icons aus mehr als 200 Icon-Sets, nutzbar in jedem Framework.
 - [Lordicon](https://lordicon.com) - Animierte Icon-Bibliothek mit über 9700 kostenlosen Icons und einem größeren Premium-Angebot, für Web, React und Figma.
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 kostenlose, handgezeichnete SVG-Icons, die sich selbst zeichnen und wackeln. MIT.
+ - [8vec](https://8vec.com) - Kostenlose Vektor-Markenlogos und Länderflaggen in SVG, druckfertigem PDF, EPS und transparentem PNG mit HEX/CMYK-Farbextraktion.
 
 ## Illustrationen
 

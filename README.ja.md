@@ -78,6 +78,7 @@
 - [Iconify](https://iconify.design) - 200 以上のアイコンセットから 30 万以上のオープンソースベクターアイコンを統一的に扱えるフレームワーク。どのフレームワークでも利用できます。
 - [Lordicon](https://lordicon.com) - 9,700以上の無料アイコンとさらに豊富なプレミアムセットを備えたアニメーションアイコンライブラリ。Web、React、Figma に対応。
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 自分で描かれ、ゆらゆら動き続ける無料の手描き SVG アイコン 197 個。MIT。
+- [8vec](https://8vec.com) - ブランドロゴや国旗の無料ベクター素材集。SVG・印刷用 PDF・EPS・透過 PNG に対応し、HEX/CMYK カラー抽出機能付き。
 
 ## イラスト
 
