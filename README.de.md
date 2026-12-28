@@ -80,7 +80,6 @@ Auch verfügbar in: [English](README.md) | [中文](README.zh.md) | [Español](R
 - [Oreo Doodle Icons](https://doodle.oreoui.com) - 197 kostenlose, handgezeichnete SVG-Icons, die sich selbst zeichnen und wackeln. MIT.
  - [8vec](https://8vec.com) - Kostenlose Vektor-Markenlogos und Länderflaggen in SVG, druckfertigem PDF, EPS und transparentem PNG mit HEX/CMYK-Farbextraktion.
 
-
 ## Illustrationen
 
 - [Artvee](https://artvee.com) - Durchsuchen und laden Sie hochauflösende Public Domain-Gemälde, Poster und Illustrationen herunter.
