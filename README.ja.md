@@ -203,6 +203,7 @@
 - [Checklist Design](https://www.checklist.design) - Web サイト・アプリ・コンポーネント・フローのベストプラクティス集。公開前に細部まで確認できる。
 - [Unicorn Studio](https://www.unicorn.studio) - インタラクティブな WebGL グラフィックやシェーダー、スクロール演出をブラウザ上で制作し、任意のサイトに埋め込めます。
 - [Kite](https://kite.new) - 💵 AIエージェントとチームが共有するデザインツール。エージェントはMCPで接続して編集可能なレイヤーを描画し、フレームはHTML・React・Tailwindとしてコピーできます。無料プランあり。
+- [AnimCut](https://animcut.com/ja) - 3D地図ルート・バーチャートレース・キネティックタイポグラフィなど13種のCanvas 2Dエンジンを搭載したブラウザ完結の解説動画メーカー。透かしなし・登録不要で1080p MP4を無料書き出し。
 
 ## 書籍
 
