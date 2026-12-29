@@ -97,6 +97,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [illlustrations.co](https://illlustrations.co) - An open-source illustration kit of 120+ illustrations in AI, SVG, PNG, EPS and Figma, free for personal and commercial use.
 - [Public Work](https://public.work) - A search engine for 100,000+ public domain images from institutions like The Met and the New York Public Library.
 - [Doodle Ipsum](https://doodleipsum.com) - The lorem ipsum of illustrations — generate placeholder artwork in flat, hand-drawn or avatar styles straight from a URL.
+- [Stick Figure SVG Poses](https://github.com/stickfigure-ai/stick-figure-svg-poses) - 60 free hand-drawn vector stick figure poses (20 poses across Ink, Chalkboard Dark, and Excalidraw themes) released under CC0.
 
 ## Templates
 
