@@ -203,6 +203,7 @@ Also available in: [中文](README.zh.md) | [Español](README.es.md) | [Françai
 - [Checklist Design](https://www.checklist.design) - Collections of best practices for websites, apps, components and flows, so you can check every detail before shipping.
 - [Unicorn Studio](https://www.unicorn.studio) - Design interactive WebGL graphics, shaders and scroll effects in the browser and embed them in any site.
 - [Kite](https://kite.new) - 💵 A design tool your AI agents and your team share: agents connect over MCP and draw editable layers, and frames copy out as HTML, React or Tailwind. Free plan.
+- [Can](https://can.zeeland.studio) - Local-first infinite canvas for notes, mind maps, and flowcharts on macOS and web, with a built-in MCP server so AI coding agents can read and arrange boards.
 
 ## Books
 
